@@ -8,7 +8,8 @@ sentence with the deleted errand as the twist.
 import os
 from pathlib import Path
 
-# Revised once by hand: dropped 'precarious stack' for pace.
+# Revised by hand: dropped 'precarious stack' for pace; the
+# nose does all the physical comedy in one word.
 LINE = ("I opened your text holding two iced coffees and the "
         "mail, tried to reply with my nose, locked my phone, "
         "and my brain deleted the whole errand.")
